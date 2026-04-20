@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "sC6kmDkBtc4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mehmet Erdem S\\source\\repos\\WinFormsApp1\\WinFormsApp1\\WinFormsApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mehmet Erdem S\\.nuget\\packages\\google-search-results-dotnet\\2.0.1\\google-search-results-dotnet.2.0.1.nupkg.sha512",
+    "C:\\Users\\Mehmet Erdem S\\.nuget\\packages\\newtonsoft.json\\12.0.2\\newtonsoft.json.12.0.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Newtonsoft.Json' 12.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-5crp-9r3c-p9vr",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}
